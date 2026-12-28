@@ -1,3 +1,17 @@
+# Bài 2: Xây dựng controller và view Blade
+
+Nhánh `bai-2` chứa code hoàn chỉnh khi học xong Bài 2.
+
+**Các bài tập:**
+
+1. Tạo HomeController, PageController và liên kết với route
+2. Xây dựng layout quản trị dùng chung: thanh trên, menu bên trái
+3. Xây dựng các view kế thừa layout
+4. Truyền dữ liệu từ controller sang view
+5. Xây dựng trang danh sách giảng viên từ mảng dữ liệu mẫu
+
+---
+
 # Hệ thống quản lý giảng viên - MH31
 
 Dự án thực hành môn MH31 - Xây dựng website bằng phần mềm mã nguồn mở, xây dựng bằng Laravel 12.
